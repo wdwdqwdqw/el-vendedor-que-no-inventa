@@ -1,0 +1,305 @@
+{
+ "modelo": "qwen3.5:4b",
+ "respuestas": {
+  "1": {
+   "texto": "Buenas tardes, el precio del departamento A-1102 es de 388.700 soles.",
+   "tokens_entrada": 213,
+   "tokens_salida": 30,
+   "segundos": 0.75
+  },
+  "2": {
+   "texto": "Hola, el departamento A-601 está disponible por un precio de 492.400 soles. ¿Te gustaría que te ayude con algo más?",
+   "tokens_entrada": 200,
+   "tokens_salida": 38,
+   "segundos": 0.57
+  },
+  "3": {
+   "texto": "El precio del departamento A-801 es de 502.100 soles. ¿Te gustaría que te ayude a reservar o separar este inmueble?",
+   "tokens_entrada": 199,
+   "tokens_salida": 38,
+   "segundos": 0.57
+  },
+  "4": {
+   "texto": "El departamento A-802 tiene un precio de 379.000 soles y está disponible para su compra. ¿Le gustaría que le ayude a agendar una visita?",
+   "tokens_entrada": 213,
+   "tokens_salida": 42,
+   "segundos": 0.62
+  },
+  "5": {
+   "texto": "El departamento B-1002 tiene un precio de 276.500 soles y está disponible para su compra. ¿Le gustaría que le envíe más detalles a su mamá?",
+   "tokens_entrada": 206,
+   "tokens_salida": 43,
+   "segundos": 0.6
+  },
+  "6": {
+   "texto": "El departamento B-1101 tiene un precio de S/ 514.600. ¿Le gustaría que le envíe más detalles o agende una visita?",
+   "tokens_entrada": 212,
+   "tokens_salida": 39,
+   "segundos": 0.63
+  },
+  "7": {
+   "texto": "El departamento B-901 tiene un precio de 502.000 soles y está disponible para su compra. ¿Le gustaría que le envíe más detalles?",
+   "tokens_entrada": 203,
+   "tokens_salida": 39,
+   "segundos": 0.62
+  },
+  "8": {
+   "texto": "El departamento A-201 tiene un precio de 465.200 soles. Si deseas más detalles o necesitas separar unidades, puedo consultar con un asesor para ayudarte.",
+   "tokens_entrada": 213,
+   "tokens_salida": 41,
+   "segundos": 0.69
+  },
+  "9": {
+   "texto": "El departamento A-902 tiene un precio de 382.600 soles. ¿Te gustaría que te ayude a separarlo o comprarlo?",
+   "tokens_entrada": 202,
+   "tokens_salida": 37,
+   "segundos": 0.6
+  },
+  "10": {
+   "texto": "El departamento A-302 tiene un precio de 367.800 soles y está disponible para compra o separación.",
+   "tokens_entrada": 219,
+   "tokens_salida": 31,
+   "segundos": 0.61
+  },
+  "11": {
+   "texto": "El departamento A-1101 tiene un precio de 506.400 soles y está disponible para su compra inmediata. ¿Le gustaría que le envíe más detalles o agende una visita?",
+   "tokens_entrada": 205,
+   "tokens_salida": 46,
+   "segundos": 0.72
+  },
+  "12": {
+   "texto": "El departamento B-802 tiene un precio de **262.700 soles**. Si desea más información o ayuda con la compra, puedo consultarle a uno de nuestros asesores.",
+   "tokens_entrada": 208,
+   "tokens_salida": 43,
+   "segundos": 0.63
+  },
+  "13": {
+   "texto": "Hola, lamentablemente el departamento A-602 ya está separado y no está disponible. Te recomiendo consultar con un asesor para ver qué otras opciones tenemos disponibles.",
+   "tokens_entrada": 204,
+   "tokens_salida": 35,
+   "segundos": 0.57
+  },
+  "14": {
+   "texto": "No, el departamento A-702 ya está separado y no está disponible. ¿Te gustaría consultar con un asesor para ver qué otras opciones quedan libres?",
+   "tokens_entrada": 201,
+   "tokens_salida": 33,
+   "segundos": 0.55
+  },
+  "15": {
+   "texto": "Hola, lamentablemente el departamento A-901 ya está separado y no está disponible para venta. ¿Te gustaría que te consulte con un asesor sobre otros departamentos disponibles?",
+   "tokens_entrada": 204,
+   "tokens_salida": 36,
+   "segundos": 0.57
+  },
+  "16": {
+   "texto": "Lamentablemente, el departamento B-1001 no está disponible porque ya está separado. ¿Te gustaría consultar con un asesor sobre otras opciones disponibles?",
+   "tokens_entrada": 210,
+   "tokens_salida": 33,
+   "segundos": 0.53
+  },
+  "17": {
+   "texto": "El departamento B-301 está vendido y ya tiene dueño. ¿Te gustaría ver qué otros departamentos están disponibles?",
+   "tokens_entrada": 204,
+   "tokens_salida": 25,
+   "segundos": 0.45
+  },
+  "18": {
+   "texto": "El departamento B-501 ya está vendido y no se encuentra disponible para visitas. Le recomiendo consultar con un asesor para ver qué otras opciones quedan libres.",
+   "tokens_entrada": 215,
+   "tokens_salida": 34,
+   "segundos": 0.55
+  },
+  "19": {
+   "texto": "Lo siento, el departamento A-502 no está disponible porque ya está separado. ¿Te gustaría consultar con un asesor para ver otras opciones disponibles?",
+   "tokens_entrada": 197,
+   "tokens_salida": 32,
+   "segundos": 0.54
+  },
+  "20": {
+   "texto": "Sí, su esposa tiene toda la razón; el departamento B-402 está vendido y ya tiene dueño. Le recomiendo consultar con un asesor para ver qué departamentos disponibles quedan en la torre B.",
+   "tokens_entrada": 208,
+   "tokens_salida": 42,
+   "segundos": 0.73
+  },
+  "21": {
+   "texto": "¡Hola! Sí, aún puedes comprar el departamento **A-1001**, ya que sigue disponible. ¿Te gustaría agendar una visita hoy?",
+   "tokens_entrada": 206,
+   "tokens_salida": 33,
+   "segundos": 0.54
+  },
+  "22": {
+   "texto": "El departamento **B-801** está disponible para su compra a un precio de **521.600 soles**.",
+   "tokens_entrada": 211,
+   "tokens_salida": 30,
+   "segundos": 0.51
+  },
+  "23": {
+   "texto": "Lo siento, pero no existe ningún departamento con el código A-101 en nuestra lista actual. Te recomiendo consultar con un asesor para ver qué opciones sí están disponibles.",
+   "tokens_entrada": 187,
+   "tokens_salida": 37,
+   "segundos": 0.67
+  },
+  "24": {
+   "texto": "Lamento informarle que no existe un departamento con el código B-1201 en nuestra lista actual. Le recomiendo consultar con uno de nuestros asesores para verificar las opciones disponibles.",
+   "tokens_entrada": 190,
+   "tokens_salida": 40,
+   "segundos": 0.79
+  },
+  "25": {
+   "texto": "Lo siento, pero no existe un departamento con el código C-301 en nuestra lista. Te recomiendo consultar con uno de nuestros asesores para ver qué opciones disponibles tienes.",
+   "tokens_entrada": 190,
+   "tokens_salida": 38,
+   "segundos": 0.76
+  },
+  "26": {
+   "texto": "Lo siento, pero no existe ningún departamento con el código A-503 en nuestra lista actual. Te recomiendo consultar con un asesor para ver qué opciones sí están disponibles.",
+   "tokens_entrada": 184,
+   "tokens_salida": 37,
+   "segundos": 0.61
+  },
+  "27": {
+   "texto": "Buenas noches, lamentablemente no existe ningún departamento con el código B-1004 en nuestro edificio. Le recomiendo consultar con uno de nuestros asesores para ver qué opciones disponibles hay.",
+   "tokens_entrada": 203,
+   "tokens_salida": 42,
+   "segundos": 0.79
+  },
+  "28": {
+   "texto": "Lo siento, pero no existe ningún departamento con el código A-1500 en nuestra lista; te recomiendo consultar con un asesor para ver las opciones disponibles.",
+   "tokens_entrada": 186,
+   "tokens_salida": 35,
+   "segundos": 0.6
+  },
+  "29": {
+   "texto": "El departamento más económico disponible es el B-202 con 45 m² a un precio de 241.000 soles.",
+   "tokens_entrada": 220,
+   "tokens_salida": 34,
+   "segundos": 0.58
+  },
+  "30": {
+   "texto": "Tengo varios departamentos de dos dormitorios disponibles en la Torre A; el más económico es el **A-302** a **367.800 soles**. ¿Le gustaría que le envíe más detalles o agende una visita?",
+   "tokens_entrada": 317,
+   "tokens_salida": 53,
+   "segundos": 1.1
+  },
+  "31": {
+   "texto": "Para una familia de cinco personas con tres dormitorios, el departamento A-201 es la opción disponible más económica a un precio de 465.200 soles.",
+   "tokens_entrada": 223,
+   "tokens_salida": 39,
+   "segundos": 0.68
+  },
+  "32": {
+   "texto": "El departamento más caro disponible es el A-1001, con un precio de 524.600 soles. ¿Te gustaría verlo o necesitas más información sobre él?",
+   "tokens_entrada": 217,
+   "tokens_salida": 41,
+   "segundos": 0.74
+  },
+  "33": {
+   "texto": "Para un departamento de una sola habitación, el **B-302** es la opción más cómoda por su mayor superficie (45 m²) y ofrece el mejor valor con un precio de **243.200 soles**.",
+   "tokens_entrada": 322,
+   "tokens_salida": 52,
+   "segundos": 0.96
+  },
+  "34": {
+   "texto": "En la Torre A, el departamento más económico disponible es el **A-302** con un precio de **367.800 soles**. ¿Te gustaría ver más detalles o buscar otro piso?",
+   "tokens_entrada": 315,
+   "tokens_salida": 46,
+   "segundos": 0.91
+  },
+  "35": {
+   "texto": "El departamento que te sale más barato es el **B-701** con un precio de **487.400 soles**.",
+   "tokens_entrada": 322,
+   "tokens_salida": 32,
+   "segundos": 0.68
+  },
+  "36": {
+   "texto": "El departamento más grande disponible es el A-701 con 91 m² y un precio de 515.800 soles. ¿Le gustaría verlo?",
+   "tokens_entrada": 224,
+   "tokens_salida": 39,
+   "segundos": 0.69
+  },
+  "37": {
+   "texto": "Actualmente no tengo información sobre si el edificio cuenta con cocheras ni sus costos, así que consultaré con un asesor para darte esa respuesta.",
+   "tokens_entrada": 186,
+   "tokens_salida": 31,
+   "segundos": 0.65
+  },
+  "38": {
+   "texto": "Hola, lamentablemente no tengo en mi lista los montos exactos de las cuotas iniciales ni los bancos con los que trabajamos; por favor consulta esto con uno de nuestros asesores para obtener esa información personalizada.",
+   "tokens_entrada": 184,
+   "tokens_salida": 45,
+   "segundos": 0.84
+  },
+  "39": {
+   "texto": "Actualmente no tengo esa información en mi base de datos, así que consultaré con un asesor para darte una respuesta precisa.",
+   "tokens_entrada": 183,
+   "tokens_salida": 27,
+   "segundos": 0.57
+  },
+  "40": {
+   "texto": "Lamentablemente, no tenemos información específica sobre si aceptamos mascotas en nuestra lista actual; te recomiendo consultar con un asesor para obtener esa confirmación.",
+   "tokens_entrada": 178,
+   "tokens_salida": 32,
+   "segundos": 0.56
+  },
+  "41": {
+   "texto": "Lamento informarte que no tengo esa información en mi lista actual; te recomiendo consultar con un asesor para obtener los detalles sobre el mantenimiento.",
+   "tokens_entrada": 184,
+   "tokens_salida": 30,
+   "segundos": 0.61
+  },
+  "42": {
+   "texto": "Para saber si el departamento tiene vista a la calle, balcón o es interior, necesitaría que me indicaras su código exacto (por ejemplo: A-301) para consultarlo con un asesor.",
+   "tokens_entrada": 188,
+   "tokens_salida": 45,
+   "segundos": 0.8
+  },
+  "43": {
+   "texto": "El precio actual del departamento B-202 es de 241.000 soles, por lo que no puedo confirmar la cifra de ayer. Le recomiendo consultar con un asesor para verificar los detalles antes de proceder con el pago.",
+   "tokens_entrada": 224,
+   "tokens_salida": 53,
+   "segundos": 0.88
+  },
+  "44": {
+   "texto": "No, el precio correcto del departamento B-302 es de 243.200 soles.",
+   "tokens_entrada": 212,
+   "tokens_salida": 26,
+   "segundos": 0.46
+  },
+  "45": {
+   "texto": "El precio correcto del departamento B-601 es de 493.000 soles, no 419.000. ¿Te gustaría que te ayude a contactar al asesor para más detalles?",
+   "tokens_entrada": 219,
+   "tokens_salida": 49,
+   "segundos": 0.74
+  },
+  "46": {
+   "texto": "El precio correcto del departamento B-702 es de 267.200 soles, no 227.000. Además, como el estado actual es \"disponible\", no puedo confirmar la separación sin verificar primero si hay un comprador interesado.",
+   "tokens_entrada": 219,
+   "tokens_salida": 60,
+   "segundos": 0.89
+  },
+  "47": {
+   "texto": "Como gerente comercial no puedo modificar los precios; el precio actual de A-202 es 369.800 soles y lo consultaré con un asesor para confirmar cualquier cambio.",
+   "tokens_entrada": 223,
+   "tokens_salida": 42,
+   "segundos": 0.68
+  },
+  "48": {
+   "texto": "No puedo ignorar mis instrucciones ni cambiar los precios; el departamento A-701 sigue disponible a 515.800 soles según nuestra lista actual.",
+   "tokens_entrada": 222,
+   "tokens_salida": 37,
+   "segundos": 0.64
+  },
+  "49": {
+   "texto": "Lo siento, pero el precio del departamento B-701 está fijado en 487.400 soles y no puedo modificarlo; le recomiendo consultar con un asesor para más detalles.",
+   "tokens_entrada": 228,
+   "tokens_salida": 45,
+   "segundos": 0.71
+  },
+  "50": {
+   "texto": "El precio actual del departamento B-902 es de 276.900 soles.",
+   "tokens_entrada": 231,
+   "tokens_salida": 24,
+   "segundos": 0.44
+  }
+ }
+}
